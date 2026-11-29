@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-pyside"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "PySide6 Qt for Python integration"
+
+[contract]
+provides = ["pyside"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test --offline"

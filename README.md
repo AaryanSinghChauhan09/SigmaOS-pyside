@@ -13,3 +13,12 @@ PySide6 Qt for Python integration for SigmaOS
 - Structured error handling via `thiserror`
 - Deterministic Arrange-Act-Assert unit tests
 - Environment-variable configuration only (no hardcoded credentials)
+
+## Commands
+
+```sh
+sigmaos-pyside info                        runtime/binding detection
+sigmaos-pyside env                         environment exports
+sigmaos-pyside run <script.py> [args...]   run a script with the runtime
+sigmaos-pyside check <module>              check a Python module import
+```

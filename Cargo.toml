@@ -1,0 +1,14 @@
+[package]
+name = "sigmaos-pyside"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS PySide6 Qt for Python integration"
+
+[lib]
+name = "sigmaos_pyside"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-pyside"
+path = "src/main.rs"
