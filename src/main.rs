@@ -29,14 +29,14 @@ fn check_import(module: &str) -> bool {
 }
 
 fn detect() -> sigmaos_pyside::PysideRuntime {
-    let mut rt = sigmaos_pyside::PysideRuntime::default();
-    rt.runtime_present = TOOLS.iter().any(|t| find_on_path(t).is_some());
-    rt.bindings = IMPORTS
-        .iter()
-        .filter(|m| check_import(m))
-        .map(|m| m.to_string())
-        .collect();
-    rt
+    sigmaos_pyside::PysideRuntime {
+        runtime_present: TOOLS.iter().any(|t| find_on_path(t).is_some()),
+        bindings: IMPORTS
+            .iter()
+            .filter(|m| check_import(m))
+            .map(|m| m.to_string())
+            .collect(),
+    }
 }
 
 fn usage() -> ! {

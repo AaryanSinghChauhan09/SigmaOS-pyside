@@ -18,8 +18,7 @@ impl PysideRuntime {
 
     /// Environment exports for SigmaOS sessions.
     pub fn env_exports(&self) -> Vec<(String, String)> {
-        let mut out = Vec::new();
-        out.push(("QT_QPA_PLATFORM".to_string(), "wayland".to_string()));
+        let out = vec![("QT_QPA_PLATFORM".to_string(), "wayland".to_string())];
         out
     }
 
