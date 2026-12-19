@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pyside-maintenance
-description: Maintain SigmaOS-pyside (system): PySide6 Qt for Python integration
+description: "Maintain SigmaOS-pyside (system): PySide6 Qt for Python integration"
 ---
 
 # SigmaOS-pyside Maintenance & Parity Skill
