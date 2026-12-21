@@ -3,7 +3,7 @@ name = "SigmaOS-pyside"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "PySide6 Qt for Python integration"
+description = "Primary interpreter/launcher present"
 
 [contract]
 provides = ["pyside"]

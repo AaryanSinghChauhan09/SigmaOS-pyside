@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** PySide6 Qt for Python integration
+- **Description:** Primary interpreter/launcher present
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-pyside` · Version `0.1.0` · Kind `-pyside` · Category `sigmaos`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
