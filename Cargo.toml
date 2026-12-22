@@ -3,7 +3,7 @@ name = "sigmaos-pyside"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS PySide6 Qt for Python integration"
+description = "Primary interpreter/launcher present"
 
 [lib]
 name = "sigmaos_pyside"
